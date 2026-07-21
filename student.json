@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Rahul",
+        "age": 20,
+        "qualification": "B.Tech",
+        "grade": "A",
+        "agg": 20
+    },
+    {
+        "id": 202,
+        "name": "rajat",
+        "age": 20,
+        "qualification": "LLB",
+        "grade": "A"
+    }
+]
